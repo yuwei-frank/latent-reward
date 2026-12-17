@@ -61,8 +61,8 @@
           Preference alignment for diffusion models usually requires repeatedly decoding noisy latents into images,
           scoring them in pixel space, and redoing the whole reward pipeline for each generator backbone. We propose
           <strong>reusable latent reward interfaces</strong> that move reward evaluation directly into latent space.
-          Our framework contains a <strong>Latent Critic</strong> that scores noisy diffusion latents using frozen
-          internal features and a lightweight <strong>Latent Bridge</strong> that maps heterogeneous VAE latent spaces
+          Our framework contains a <strong>Latent Critic</strong> that scores noisy diffusion latents using features from a pretrained
+          diffusion backbone and a lightweight <strong>Latent Bridge</strong> that maps heterogeneous VAE latent spaces
           into a canonical space. The resulting interface is reusable across multiple generators and supports both
           <strong>post-training alignment</strong> and <strong>test-time alignment</strong>. It improves quality while
           reducing expensive decode-and-score loops, yielding up to <strong>1.77× speedup</strong> and saving up to
